@@ -6,6 +6,16 @@
     <description>DuoPaste daemon updates</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.1285</title>
+      <guid isPermaLink="false">1ea9650834e53a6fed872b346926b7d140d95e53</guid>
+      <sparkle:version>1286</sparkle:version>
+      <sparkle:shortVersionString>0.1.1285</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <pubDate>Sat, 12 Dec 2026 13:29:40 +0000</pubDate>
+      <description><![CDATA[<h3>Build 1286 · 1ea9650</h3><ul><li>常规设置新增本机自动快照开关，关闭后保留已有备份并继续清理附件 (#58)</li></ul>]]></description>
+      <enclosure url="https://github.com/jizhi0v0/duo-paste-releases/releases/download/v0.1.1285/DuoPaste-0.1.1285.dmg" sparkle:edSignature="lK7UAJ9kixYDyp3mw6wlfE9pZJgKBgVktLdZMevnvXVp176012zQ7RkWv2t64ggL9pz98EB+P4W26O5/hh3ZDg==" length="12656993" type="application/octet-stream" />
+    </item>
+    <item>
       <title>Version 0.1.1285-beta+1ea9650</title>
       <guid isPermaLink="false">1ea9650834e53a6fed872b346926b7d140d95e53</guid>
       <sparkle:version>1285</sparkle:version>
@@ -13,7 +23,7 @@
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <sparkle:channel>beta</sparkle:channel>
       <pubDate>Sat, 12 Dec 2026 13:21:34 +0000</pubDate>
-      <description><![CDATA[<h3>Build 1285 · 1ea9650</h3><ul><li>常规设置新增本机自动快照开关，关闭后保留已有备份并继续清理附件 (#58)</li></ul>]]></description>
+      <description>&lt;h3&gt;Build 1285 · 1ea9650&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;常规设置新增本机自动快照开关，关闭后保留已有备份并继续清理附件 (#58)&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/jizhi0v0/duo-paste-releases/releases/download/v0.1.1285-beta+1ea9650/DuoPaste-0.1.1285-beta+1ea9650.dmg" sparkle:edSignature="AJlHC/CNURTFBvXR6oLpvymrbidwKP5XsL//tVIax+BJGwasK+Kx7YLLQkLLBVExJmGtMPHpeINsCh1LotLpDg==" length="12656943" type="application/octet-stream" />
     </item>
     <item>
@@ -212,17 +222,6 @@
       <pubDate>Mon, 01 Jun 2026 00:17:13 +0000</pubDate>
       <description>&lt;h3&gt;Build 1249 · 3079150&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;feat(export): test hardening + VACUUM UX + finishExport helper (#57)&lt;/li&gt;&lt;/ul&gt;</description>
       <enclosure url="https://github.com/jizhi0v0/duo-paste-releases/releases/download/v0.1.1249-beta+3079150/DuoPaste-0.1.1249-beta+3079150.dmg" sparkle:edSignature="ZwRJUrsZscAY8OlC/TH+L7skKeFluF0pG/5JH4jzWqpitscEi5o+zYHj9ITJQGIboOU2/ot+AG3SAzydI7hhCA==" length="11049200" type="application/octet-stream" />
-    </item>
-    <item>
-      <title>Version 0.1.1248-beta+3f28d52</title>
-      <guid isPermaLink="false">3f28d52516d7064c932d5eaca6498d3ef04e7402</guid>
-      <sparkle:version>1248</sparkle:version>
-      <sparkle:shortVersionString>0.1.1248-beta+3f28d52</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
-      <pubDate>Sun, 31 May 2026 16:12:45 +0000</pubDate>
-      <description>&lt;h3&gt;Build 1248 · 3f28d52&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;feat(export): fold-aware + streaming + progress + cancel + cleanup (#55)&lt;/li&gt;&lt;/ul&gt;</description>
-      <enclosure url="https://github.com/jizhi0v0/duo-paste-releases/releases/download/v0.1.1248-beta+3f28d52/DuoPaste-0.1.1248-beta+3f28d52.dmg" sparkle:edSignature="XNRNZiCVntRiF4TH48WsZloqTycaIVBX3jLho+5jEKYut01WW0IjP0psUeo+FqATyPTbBXGJ67SYjgIIgbrjDQ==" length="11048556" type="application/octet-stream" />
     </item>
   </channel>
 </rss>
